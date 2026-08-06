@@ -1,0 +1,14 @@
+{
+  "name": "band3-engine-server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Server für die Band 3 Engine: liefert die Engine, Kapitelinhalte und Themes aus und stellt die optionale, ausschliesslich serverseitige KI-Anbindung bereit.",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "openai": "^4.55.0"
+  }
+}
