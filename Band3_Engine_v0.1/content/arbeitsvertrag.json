@@ -1,0 +1,97 @@
+{
+  "id": "arbeitsvertrag",
+  "title": "Der Arbeitsvertrag",
+  "band": "Band 3 – Administration des Lebens",
+  "intro": "Ein Arbeitsvertrag regelt mehr, als auf den ersten Blick sichtbar ist. Diese Vertiefung zeigt an einer Alltagssituation, worauf es vor der Unterschrift ankommt.",
+  "estimatedMinutes": [5, 10],
+  "situation": "Du hast eine neue Stelle in Aussicht. Der Arbeitsvertrag liegt zur Unterschrift bereit. Bevor du unterschreibst, lohnt sich ein zweiter Blick – nicht aus Misstrauen, sondern weil ein Vertrag oft mehr regelt, als im Gespräch besprochen wurde.",
+  "steps": [
+    {
+      "id": "pensum-planbarkeit",
+      "type": "decision",
+      "title": "60 Prozent, aber wann?",
+      "scenario": "Der Vertrag sieht ein Pensum von 60 % vor. Gleichzeitig steht darin: «Einsatz nach Bedarf, Arbeitszeiten gemäss Dienstplan.» Der Dienstplan wird jeweils donnerstags für die folgende Woche bekanntgegeben. Ein wöchentlicher Kurs, der dir wichtig ist, findet dienstags statt.",
+      "question": "Was tust du, bevor du unterschreibst?",
+      "multipleReasonable": true,
+      "options": [
+        {
+          "id": "a",
+          "text": "Unterschreiben und hoffen, dass sich Dienstags-Einsätze von selbst vermeiden lassen.",
+          "consequence": "Ohne schriftliche Regelung gibt es keine Grundlage, sich später auf den Kurs zu berufen. Wird der Dienstplan ungünstig erstellt, bleibt wenig Handhabe."
+        },
+        {
+          "id": "b",
+          "text": "Schriftlich nachfragen, an welchen Tagen und in welchem Zeitfenster Einsätze möglich sind, und sich das bestätigen lassen.",
+          "consequence": "Vor der Unterschrift ist klar, ob der Kurs planbar bleibt. Eine schriftliche Bestätigung lässt sich bei Bedarf auch später noch belegen."
+        },
+        {
+          "id": "c",
+          "text": "Davon ausgehen, dass 60 % automatisch feste Tage bedeutet, und ohne Rückfrage unterschreiben.",
+          "consequence": "Ein Pensum in Prozent sagt für sich allein nichts darüber aus, an welchen Tagen gearbeitet wird. Diese Annahme kann sich als falsch herausstellen, sobald der erste Dienstplan vorliegt."
+        },
+        {
+          "id": "d",
+          "text": "Sich auf die mündliche Zusage einer künftigen Kollegin verlassen, dienstags nicht eingeteilt zu werden.",
+          "consequence": "Eine mündliche Zusage von einer Person ohne Entscheidungsbefugnis bindet den Betrieb nicht und lässt sich im Streitfall kaum nachweisen."
+        }
+      ]
+    },
+    {
+      "id": "klausel-pruefen",
+      "type": "find-error",
+      "title": "Fehler in der Vertragsklausel finden",
+      "documentLabel": "Ausschnitt aus dem Vertragsentwurf:",
+      "documentText": "«Das Arbeitspensum beträgt 60 %. Die Einsätze erfolgen jederzeit nach Bedarf des Betriebs. Ein Anspruch auf eine bestimmte Anzahl Arbeitsstunden oder eine Mindestankündigungsfrist besteht nicht.»",
+      "instruction": "Welche Stelle dieser Klausel ist das eigentliche Problem?",
+      "spots": [
+        {
+          "id": "a",
+          "label": "„Das Arbeitspensum beträgt 60 %.“",
+          "isIssue": false,
+          "explanation": "Eine Pensumsangabe für sich allein ist üblich und unproblematisch."
+        },
+        {
+          "id": "b",
+          "label": "„… jederzeit nach Bedarf … kein Anspruch auf eine bestimmte Anzahl Arbeitsstunden … keine Mindestankündigungsfrist.“",
+          "isIssue": true,
+          "explanation": "Ein festes Pensum wird hier mit praktisch unbegrenzter Abrufbereitschaft kombiniert, ohne jede Planbarkeit. Offen bleibt, wie viele Stunden tatsächlich geschuldet sind und wann Einsätze überhaupt bekannt werden. Das erschwert es, Kurse, Betreuung oder eine zweite Tätigkeit verlässlich zu planen."
+        },
+        {
+          "id": "c",
+          "label": "Der Begriff „Betrieb“.",
+          "isIssue": false,
+          "explanation": "Der Begriff selbst ist neutral und in Arbeitsverträgen üblich."
+        }
+      ]
+    },
+    {
+      "id": "eigene-einschaetzung",
+      "type": "freetext",
+      "title": "Was würdest du tun?",
+      "scenario": "Im Vertragsentwurf fehlt eine Regelung dazu, welche Kündigungsfrist nach der Probezeit gilt. Auf Nachfrage heisst es nur: «Das regeln wir dann.»",
+      "prompt": "Beschreibe in eigenen Worten, wie du in dieser Situation vorgehen würdest.",
+      "offlinePoints": [
+        "Eine mündliche Zusage wie „das regeln wir dann“ ist im Streitfall schwer nachweisbar.",
+        "Sinnvoll ist, die Frist vor der Unterschrift schriftlich festzuhalten oder zumindest schriftlich nachzufragen.",
+        "Fehlt eine vertragliche Regelung, gilt im Zweifel die gesetzliche Frist – das lohnt sich vorher zu prüfen, nicht erst im Streitfall.",
+        "Nächster Schritt: Rückfrage stellen, Antwort schriftlich einholen (eine E-Mail genügt), erst danach unterschreiben."
+      ],
+      "aiContext": "Rolle: Inhaltliches Feedback zu einer Freitextantwort in einem Entscheidungstraining zum Thema Arbeitsvertrag (Schweiz). Beurteile ausschliesslich den Inhalt: erkannte Punkte, übersehene Risiken, sinnvoller nächster Schritt. Rechtschreibung, Grammatik und Ausdruck werden nicht kommentiert oder korrigiert. Erfinde keine Gesetzesartikel oder Fristen, die nicht sicher bekannt sind – im Zweifel offen benennen, dass dies zu prüfen ist. Sachlicher, wertschätzender Ton ohne Bewertung der Person."
+    }
+  ],
+  "closing": {
+    "keyInsights": [
+      "Ein Pensum in Prozent sagt nichts über die Verteilung der Arbeitszeit aus – das muss separat geklärt werden.",
+      "Mündliche Zusagen sind im Streitfall schwer zu belegen. Wichtige Punkte gehören schriftlich festgehalten.",
+      "Fehlt eine Regelung im Vertrag, gilt nicht automatisch das zuletzt Besprochene – im Zweifel schriftlich nachfragen."
+    ],
+    "document": {
+      "name": "Checkliste Arbeitsvertrag prüfen",
+      "note": "Für den Lebensordner: Punkte, die vor der Unterschrift geklärt sein sollten."
+    }
+  },
+  "ownQuestion": {
+    "enabled": true,
+    "aiContext": "Rolle: Freie Fragen zum Thema Arbeitsvertrag und Berufsleben in der Schweiz im Rahmen eines Entscheidungstrainings beantworten. Antworte direkt, verständlich und handlungsorientiert. Stelle Rückfragen, wenn entscheidende Angaben fehlen. Unterscheide klar zwischen gesicherten Regeln, Einschätzung und offenen Punkten. Erfinde keine Gesetzesgrundlagen. Weise bei Fristen, Kündigung, ausstehendem Lohn, Krankheit, Diskriminierung, grösseren finanziellen Folgen oder einem laufenden Streit darauf hin, dass Vertrag, GAV/L-GAV und eine geeignete Fachstelle geprüft werden sollten. Bitte nie um unnötige persönliche Daten. Ersetzt keine Rechtsberatung."
+  }
+}

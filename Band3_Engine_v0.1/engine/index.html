@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Vertiefung – Administration des Lebens</title>
+  <meta name="description" content="Interaktive Vertiefung zu Band 3 – Administration des Lebens.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles/engine.css">
+</head>
+<body>
+  <a class="skip-link" href="#screen">Zum Inhalt springen</a>
+
+  <main class="shell">
+    <div class="progress-wrap" id="progressWrap" hidden>
+      <div class="progress-row">
+        <span id="progressText">Schritt 1 von 1</span>
+      </div>
+      <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+    </div>
+
+    <div id="screen" tabindex="-1"></div>
+
+    <footer class="app-footer">
+      <p>Band 3 Engine · funktioniert ohne KI vollständig · keine dauerhafte Speicherung von Eingaben</p>
+    </footer>
+  </main>
+
+  <div id="liveRegion" class="visually-hidden" role="status" aria-live="polite"></div>
+
+  <script type="module" src="scripts/engine.js"></script>
+</body>
+</html>

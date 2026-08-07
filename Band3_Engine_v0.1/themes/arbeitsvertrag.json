@@ -1,0 +1,33 @@
+{
+  "id": "arbeitsvertrag",
+  "title": "Der Arbeitsvertrag – Vertiefung",
+  "colors": {
+    "ink": "#1c2b2b",
+    "paper": "#f5f2ea",
+    "card": "#ffffff",
+    "accent": "#3d7a6a",
+    "accentDark": "#24493e",
+    "muted": "#5c6b66",
+    "line": "#dcdccf",
+    "ok": "#245b3f",
+    "warn": "#8a5a12",
+    "danger": "#8a1f2b",
+    "focus": "#1a5fb4"
+  },
+  "font": {
+    "body": "'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif",
+    "heading": "Georgia, 'Iowan Old Style', serif"
+  },
+  "icons": {
+    "start": "📄",
+    "decision": "🧭",
+    "findError": "🔍",
+    "freetext": "✍️",
+    "ownQuestion": "💬",
+    "document": "🗂️"
+  },
+  "background": {
+    "type": "color",
+    "value": "#f5f2ea"
+  }
+}

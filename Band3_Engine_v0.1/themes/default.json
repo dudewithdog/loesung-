@@ -1,0 +1,33 @@
+{
+  "id": "default",
+  "title": "Vertiefung – Administration des Lebens",
+  "colors": {
+    "ink": "#1b1b1b",
+    "paper": "#f6f5f2",
+    "card": "#ffffff",
+    "accent": "#3a6b6b",
+    "accentDark": "#274949",
+    "muted": "#5c6663",
+    "line": "#dcded9",
+    "ok": "#245b3f",
+    "warn": "#8a4a12",
+    "danger": "#8a1f2b",
+    "focus": "#1a5fb4"
+  },
+  "font": {
+    "body": "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif",
+    "heading": "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif"
+  },
+  "icons": {
+    "start": "📄",
+    "decision": "🧭",
+    "findError": "🔍",
+    "freetext": "✍️",
+    "ownQuestion": "💬",
+    "document": "🗂️"
+  },
+  "background": {
+    "type": "color",
+    "value": "#f6f5f2"
+  }
+}
